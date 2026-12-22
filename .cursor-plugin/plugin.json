@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "threadify-workflows",
+  "version": "0.47.0",
+  "description": "AI writing you'd actually keep. Draft Threads posts in your own voice, review replies, check post performance, and schedule the posts you approve.",
+  "author": {
+    "name": "Threadify"
+  },
+  "homepage": "https://www.threadify.app/home",
+  "repository": "https://github.com/lennoxsaint/Threadify-workflows",
+  "license": "MIT",
+  "keywords": [
+    "threadify",
+    "threads",
+    "writing",
+    "mcp",
+    "workflows",
+    "agent-skills"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json"
+}
