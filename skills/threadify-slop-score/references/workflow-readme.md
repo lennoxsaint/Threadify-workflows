@@ -20,7 +20,7 @@ It's free: it runs in your agent on your computer, and the post is written and s
 Copy this into your terminal (Claude Code and Codex; it installs Slop Score on its own):
 
 ```sh
-npx --yes github:lennoxsaint/Threadify-workflows#v0.47.0 install --version 0.47.0 --workflows slop-score --targets claude,codex --disable-auto-update
+npx --yes github:lennoxsaint/Threadify-workflows#v0.47.1 install --version 0.47.1 --workflows slop-score --targets claude,codex --disable-auto-update
 ```
 
 Then say `/threadify-slop-score`. Want every Threadify workflow instead? Use `--workflows all`.

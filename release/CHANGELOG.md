@@ -1,3 +1,7 @@
+# 0.47.1
+
+- feat: add .cursor-plugin/plugin.json for Cursor Marketplace (#95)
+
 # 0.47.0
 
 - Slop Score installs on its own: `--workflows slop-score` (or any workflow id, comma separated) installs only those skills, on every client, Codex included.

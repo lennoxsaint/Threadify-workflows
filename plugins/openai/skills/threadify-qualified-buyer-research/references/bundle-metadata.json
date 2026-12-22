@@ -55,7 +55,7 @@
     {
       "source": "release/release-intent.json",
       "target": "release-metadata.json",
-      "sha256": "61954eaa2f60160ffac710057e5af78cdfb8bbd1ecc320addcbd38a6a1f1a6ad"
+      "sha256": "faa436a78905f7f54ab80c9384941bb5fd1431a052bec6a6a33898068ea88772"
     },
     {
       "source": "scripts/qualified-buyer-update-on-use.mjs",

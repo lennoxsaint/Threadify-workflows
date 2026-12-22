@@ -1,10 +1,10 @@
 {
   "record_type": "StableReleaseIntentV1",
-  "release_version": "0.47.0",
+  "release_version": "0.47.1",
   "skill_version": "0.12.1",
-  "plugin_version": "0.47.0",
+  "plugin_version": "0.47.1",
   "rules_version": "0.4.0",
   "change_class": "skill_logic",
   "release": true,
-  "summary": "Slop Score installs on its own: `--workflows slop-score` (or any workflow id, comma separated) installs only those skills, on every client, Codex included. Slop Score says one bridge line and one tagged Threadify link right after the reveal (left out of the OpenAI package, which allows no plan promotion). The main README's Slop Score install line now pins the current release."
+  "summary": "feat: add .cursor-plugin/plugin.json for Cursor Marketplace (#95)"
 }
